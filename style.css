@@ -1,0 +1,305 @@
+body {
+    margin: 0;
+    background-image: url(images/bg01.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.header {
+    height: 90px;
+    padding-left: 40px;
+    padding-right: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(20, 20, 20, 0.7);
+    backdrop-filter: blur(10px);
+}
+
+.header img {
+    width: 150px;
+    height: auto;
+}
+
+.logo-cont {
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+}
+
+.headertext {
+    display: flex;
+    align-items: center;
+}
+
+.headerrefs {
+    margin-left: 25px;
+    font-family: 'Trebuchet MS', sans-serif;
+    border-radius: 10%;
+    font-size: 16px;
+    color: #D1CFCB;
+    text-decoration: none;
+}
+
+.hero {
+    margin-top: 90px;
+    height: 720px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    font-size: 64px;
+    color: #E6E4E1;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    font-size: 26px;
+    color: #A8A49E;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color: #D1CFCB;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-content a {
+    display: inline-block;
+    background-color: #6E1E2A;
+    color: #E6E4E1;
+    text-decoration: none;
+    padding: 15px 32px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+}
+
+
+.about {
+    background-color: #DCDAD7;
+    padding: 80px 50px;
+    text-align: left;
+}
+
+.about h2 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    font-size: 36px;
+    color: #141414;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-left: 4px solid #6E1E2A;
+    padding-left: 15px;
+}
+
+.about p {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    color: #2C2C2E;
+    line-height: 1.8;
+}
+.features {
+    background-color: #1F1F21;
+    padding: 80px 10%;
+    text-align: left;
+}
+
+.features h2 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    font-size: 36px;
+    color: #E6E4E1;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.feature-card {
+    width: 600px;
+    background-color: #DCDAD7;
+    padding: 30px;
+    border-left: 4px solid #6E1E2A;
+    margin-left: 10px;
+}
+
+.feature-card h3 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    color: #6E1E2A;
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #2C2C2E;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.popular {
+    background-color: #DCDAD7;
+    padding: 80px 10%;
+    text-align: center;
+    border-top: 1px solid #B8B5B0;
+}
+
+.popular h2 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    font-size: 36px;
+    color: #141414;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.popular-text {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    color: #3A3A3C;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+.popular-cont {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.dish-card {
+    width: 500px;
+    background-color: #E6E4E1;
+    padding: 18px;
+    text-align: left;
+    border: 1px solid #B8B5B0;
+    margin-left: 10px;
+}
+
+
+.dish-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    background-color: #2C2C2E;
+    margin-bottom: 15px;
+}
+
+.dish-card h3 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    font-size: 19px;
+    color: #141414;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.dish-card p {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 14px;
+    color: #3A3A3C;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.dish-card span {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    color: #6E1E2A;
+    font-size: 19px;
+}
+
+.menu-button {
+    display: inline-block;
+    background-color: #141414;
+    color: #E6E4E1;
+    text-decoration: none;
+    padding: 15px 35px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    border: 1px solid #6E1E2A;
+}
+
+.footer {
+    background-color: #141414;
+    color: #D1CFCB;
+    padding: 50px 50px 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-logo img {
+    width: 150px;
+}
+
+.footer h3 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+    color: #E6E4E1;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.footer p,
+.footer a {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 14px;
+    color: #B8B5B0;
+}
+
+.footer a {
+    display: block;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-bottom {
+    width: 100%;
+    border-top: 1px solid #3A3A3C;
+    margin-top: 35px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.footer-social img {
+    width: 50px;
+    height: 50px;
+}
+.footer-social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.footer-social h3 {
+    width: 100%;
+}
+
+.footer-social a {
+    margin-left: 10px;
+}
