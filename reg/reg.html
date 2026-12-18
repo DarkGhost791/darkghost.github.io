@@ -1,0 +1,81 @@
+<html lang="ru">
+
+<head>
+    <link rel="stylesheet" href="reg.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню</title>
+</head>
+
+<body>
+    <nav class="header">
+        <div class="logo-cont">
+            <img src="../images/logo.svg" alt="">
+        </div>
+        <div class="headertext">
+            <a class="headerrefs" href="../index.html">Главная</a>
+            <a class="headerrefs" href="../menu/menu.html">Меню</a>
+            <a class="headerrefs" href="../contacts/contacts.html">Контакты</a>
+            <a class="headerrefs" href="reg.html">Бронирование</a>
+        </div>
+    </nav>
+    <main class="reservation">
+        <h1>Бронирование столика</h1>
+        <form action="../index.html">
+            <label for="name">Ваше имя</label>
+            <input type="text" placeholder="Введите имя">
+
+            <label for="tel">Номер телефона</label>
+            <input type="tel" placeholder="+7(___) ___-__-__">
+
+            <label for="mail">Электронная почта</label>
+            <input type="email" placeholder="Введите email">
+
+            <label for="date">Дата посещения</label>
+            <input type="date">
+
+            <label for="">Время посещения</label>
+            <input type="time">
+
+            <label for="numofguests">Количество гостей</label>
+            <select name="numofguests" id="numguests">
+                <option value="">Выберите количество</option>
+                <option value="">1 человек</option>
+                <option value="">2 человека</option>
+                <option value="">3 человека</option>
+                <option value="">4 человека</option>
+                <option value="">5 и более</option>
+            </select>
+
+            <label>Пожелания к бронированию</label>
+            <textarea placeholder="Напишите ваши пожелания"></textarea>
+
+            <button type="submit">Забронировать столик</button>
+        </form>
+    </main>
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <img src="../images/logo.svg" alt="LUNETTA">
+            <p>Искусство итальянского вкуса</p>
+        </div>
+    
+        <!-- <div class="footer-contacts"> -->
+            <!-- <h3>Контакты</h3> -->
+            <!-- <p>+7 (900) 123-45-67</p> -->
+            <!-- <p>info@lunetta.ru</p> -->
+            <!-- <p>Ежедневно: 12:00–23:00</p> -->
+        <!-- </div> -->
+    
+        <div class="footer-social">
+            <h3>Мы в соцсетях</h3>
+            <a href="https://vk.ru/villakapri"><img src="../contacts/logo/VK_Compact_Logo.svg"></a>
+            <a href="https://t.me/s/caffe_italia_spb"><img src="../contacts/logo/Telegram_logo.svg"></a>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2026 LUNETTA. Все права защищены.</p>
+        </div>
+    
+    </footer>
+</body>
