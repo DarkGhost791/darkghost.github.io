@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 340 150">
+
+    <path
+        d="M170 13 A34 34 0 1 0 202 63
+           A27 27 0 1 1 170 13Z"
+        fill="#C5A46D"/>
+
+    <circle cx="215" cy="24" r="2" fill="#C5A46D"/>
+    <circle cx="124" cy="45" r="1.8" fill="#C5A46D"/>
+
+    <text x="170" y="101"
+          text-anchor="middle"
+          fill="#FFF8EB"
+          font-family="Georgia, serif"
+          font-size="39"
+          letter-spacing="4">
+        LUNETTA
+    </text>
+
+    <path d="M69 117 H125 M215 117 H271"
+          stroke="#C5A46D"
+          stroke-width="1"/>
+
+    <text x="170" y="121"
+          text-anchor="middle"
+          fill="#C5A46D"
+          font-family="Arial, sans-serif"
+          font-size="9"
+          letter-spacing="3">
+        ITALIAN RESTAURANT
+    </text>
+
+</svg>
